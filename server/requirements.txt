@@ -1,0 +1,27 @@
+# Kwaks AI Assistant - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+
+# Google Gemini AI
+google-genai>=1.0.0
+
+# Web Scraping
+playwright>=1.41.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Extractive Summarization (TF-IDF + LexRank)
+nltk>=3.8
+scikit-learn>=1.4
+numpy>=1.26
+networkx>=3.2
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Production Server (optional)
+gunicorn>=21.0.0
